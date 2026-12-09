@@ -212,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0319-bulb-switcher](https://github.com/Dinesh2006-Dudi/my-leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/Dinesh2006-Dudi/my-leetcode-solutions/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Dinesh2006-Dudi/my-leetcode-solutions/tree/master/0342-power-of-four) |
+| [0343-integer-break](https://github.com/Dinesh2006-Dudi/my-leetcode-solutions/tree/master/0343-integer-break) |
 | [0412-fizz-buzz](https://github.com/Dinesh2006-Dudi/my-leetcode-solutions/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/Dinesh2006-Dudi/my-leetcode-solutions/tree/master/0415-add-strings) |
 | [0509-fibonacci-number](https://github.com/Dinesh2006-Dudi/my-leetcode-solutions/tree/master/0509-fibonacci-number) |
@@ -327,6 +328,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/Dinesh2006-Dudi/my-leetcode-solutions/tree/master/0005-longest-palindromic-substring) |
 | [0053-maximum-subarray](https://github.com/Dinesh2006-Dudi/my-leetcode-solutions/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Dinesh2006-Dudi/my-leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0343-integer-break](https://github.com/Dinesh2006-Dudi/my-leetcode-solutions/tree/master/0343-integer-break) |
 | [0392-is-subsequence](https://github.com/Dinesh2006-Dudi/my-leetcode-solutions/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/Dinesh2006-Dudi/my-leetcode-solutions/tree/master/0509-fibonacci-number) |
 | [0678-valid-parenthesis-string](https://github.com/Dinesh2006-Dudi/my-leetcode-solutions/tree/master/0678-valid-parenthesis-string) |
