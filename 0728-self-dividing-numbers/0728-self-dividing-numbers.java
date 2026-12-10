@@ -1,25 +1,27 @@
 class Solution {
     public List<Integer> selfDividingNumbers(int left, int right) {
+        
         ArrayList<Integer> res=new ArrayList<>();
+        for(int i=left;i<=right;i++)
+        {
+            int curr=i;
 
-           for (int i = left; i <= right; i++) {
-            int current = i;
+            while(curr>0)
+            {
+                int digit=curr%10;
 
-            while (current > 0) {
-                int digit = current % 10;
-
-                if (digit == 0 || i % digit != 0) {
+                if(digit==0 || i%digit!=0)
+                {
                     break;
                 }
-
-                current /= 10;
+                curr/=10;
             }
+                if(curr==0)
+                {
+                    res.add(i);
+                }
 
-            if (current == 0) {
-                res.add(i);
-            }
         }
-
         return res;
     }
 }
