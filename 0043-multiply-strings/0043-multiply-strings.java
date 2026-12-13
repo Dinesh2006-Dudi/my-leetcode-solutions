@@ -1,7 +1,8 @@
 class Solution {
-    public String multiply(String num1, String num2) {
-        
-        int m=num1.length();
+
+public String mul(String num1, String num2)
+{
+     int m=num1.length();
         int n=num2.length();
 
         int arr[]=new int[m+n];
@@ -32,6 +33,11 @@ class Solution {
             }
         }
         return sb.length()==0? "0": sb.toString();
+}
+
+    public String multiply(String num1, String num2) {
+        
+       return mul(num1,num2);
 
         }
 }
