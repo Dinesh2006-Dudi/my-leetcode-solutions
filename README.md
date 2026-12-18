@@ -170,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Dinesh2006-Dudi/my-leetcode-solutions/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Dinesh2006-Dudi/my-leetcode-solutions/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3446-sort-matrix-by-diagonals](https://github.com/Dinesh2006-Dudi/my-leetcode-solutions/tree/master/3446-sort-matrix-by-diagonals) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Dinesh2006-Dudi/my-leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Dinesh2006-Dudi/my-leetcode-solutions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Dinesh2006-Dudi/my-leetcode-solutions/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/Dinesh2006-Dudi/my-leetcode-solutions/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
@@ -381,6 +382,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Dinesh2006-Dudi/my-leetcode-solutions/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Dinesh2006-Dudi/my-leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/Dinesh2006-Dudi/my-leetcode-solutions/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Dinesh2006-Dudi/my-leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Dinesh2006-Dudi/my-leetcode-solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Greedy
 |  |
@@ -526,6 +528,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1004-max-consecutive-ones-iii](https://github.com/Dinesh2006-Dudi/my-leetcode-solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1480-running-sum-of-1d-array](https://github.com/Dinesh2006-Dudi/my-leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/Dinesh2006-Dudi/my-leetcode-solutions/tree/master/1732-find-the-highest-altitude) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Dinesh2006-Dudi/my-leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3904-smallest-stable-index-ii](https://github.com/Dinesh2006-Dudi/my-leetcode-solutions/tree/master/3904-smallest-stable-index-ii) |
 ## Simulation
 |  |
@@ -710,4 +713,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Dinesh2006-Dudi/my-leetcode-solutions/tree/master/0319-bulb-switcher) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Dinesh2006-Dudi/my-leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
